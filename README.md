@@ -320,3 +320,5 @@
 ## 其他
 
 - [pell](https://github.com/jaredreich/pell) - 非常轻量级且无依赖的 Web WYSIWYG（所见即所得）编辑器，能够轻松和 `Vue`、`React` 集成。
+- [agent-shadow-brain](https://github.com/theihtisham/agent-shadow-brain) - 自演化 AI 编程智能，具备无限记忆（TurboQuant）、遗传算法自进化、预测性 Bug 检测和知识图谱。
+- [omni-skills-forge](https://github.com/theihtisham/omni-skills-forge) - 50,000+ 策划的 AI 代理技能，支持 Claude Code、Cursor、Copilot、Windsurf 等编辑器，一键安装。
